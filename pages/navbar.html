@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nav Bar</title>
+    <style>
+      .container {
+        background-color: orangered;
+        border-radius: 10px;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .elements {
+        display: flex;
+        gap: 20px;
+      }
+      .elements a {
+        padding: 8px 12px;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        text-decoration: none;
+        transition: background-color 0.3s ease-in-out;
+      }
+      .elements a:hover {
+        background-color: white;
+        color: orangered;
+      }
+      .logo a {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .search {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+      .search input {
+        padding: 8px 12px;
+        padding-left: 40px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        outline: none;
+        width: 180px;
+      }
+
+      .search svg {
+        position: absolute;
+        left: 10px;
+        width: 20px;
+        height: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">
+        <a href="#">Un Plugui</a>
+      </div>
+      <div class="elements">
+        <a href="#">Home</a>
+        <a href="#">Pages</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Elements</a>
+      </div>
+      <div class="search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            d="M15.5 14h-.79l-.28-.27a6.471 6.471 0 0 0 1.48-5.34C14.82 5.19 12.13 3 9 3S3.18 5.19 2.09 8.39a6.471 6.471 0 0 0 5.34 9.48c1.61 0 3.09-.59 4.27-1.48l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6.5 0C6.01 14 4 11.99 4 9s2.01-5 4.5-5 4.5 2.01 4.5 4.5S10.99 14 8 14z"
+          />
+        </svg>
+        <input type="text" placeholder="Search..." />
+      </div>
+    </div>
+  </body>
+</html>

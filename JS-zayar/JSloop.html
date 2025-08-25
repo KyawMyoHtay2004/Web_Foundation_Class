@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>JS</h1>
+    <p id="output"></p>
+    <script>
+      // for loop
+      // if else
+      // switch statement
+      // function
+
+      //   lucky draw -> name == 'aung aung' && age > 18
+
+      // if(condition){
+
+      // }else{
+
+      // }
+
+      let users = [
+        { name: "aung aung", age: 20 },
+        { name: "hla hla", age: 10 },
+        { name: "kyaw kyaw", age: 21 },
+      ];
+
+      for (let i = 0; i < users.length; i++) {
+        if (users[i].name == "aung aung" && users[i].age > 18) {
+          console.log("Winner");
+        } else if (users[i].name == "hla hla") {
+          console.log("Winner");
+        } else {
+          console.log("Try Again");
+        }
+      }
+
+      for (let i = 0; i < users.length; i++) {
+        if (true) {
+          console.log("hello");
+        } else if (condition) {
+          console.log("else if block");
+        } else {
+          console.log("else block");
+        }
+      }
+
+      switch (users[0].name) {
+        case "aung aung":
+          console.log("winner");
+          break;
+        case "hla hla":
+          console.log("winner");
+          break;
+        case "mg mg":
+          console.log("loser");
+          break;
+        default:
+          console.log("try again");
+          break;
+      }
+
+      function calculateArea(width, height) {
+        console.log("hello");
+        return width * height;
+      }
+
+      function add(num1, num2) {
+        let a = num1;
+        let b = num2;
+        return a + b;
+      }
+
+      let functionResult = add(30, 90);
+      console.log(functionResult);
+      console.log(calculateArea(4, 5));
+      console.log(add(1, 2));
+
+      let number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+      //   function double() {
+      //     console.log("Greeting");
+      //   }
+      //   double();
+      //   double();
+
+      function double(value) {
+        console.log(value * 2);
+      }
+      double(4);
+      double(5);
+
+      //   for (counter : loop end condition ; increment){
+
+      // }
+      //   for (let i = 0; i < number.length; i++) {
+      //     let double = number[i] * 2;
+      //     console.log(double);
+      //     // console.log(number[i] * 2);
+      //   }
+      // number * 2 --> console
+      //   console.log(number[0] * 2);
+      //   console.log(number[1] * 2);
+    </script>
+  </body>
+</html>

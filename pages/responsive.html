@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        text-decoration: none;
+        box-sizing: border-box;
+      }
+
+      .container {
+        width: 100vw;
+        height: 100vh;
+      }
+
+      @media (min-width: 425px) {
+        .container {
+            background-color: yellow;
+        }
+      }
+      @media (min-width: 768px) {
+        .container {
+          background-color: blue;
+        }
+      }
+      @media (min-width: 1024px) {
+        .container {
+          background-color: red;
+        }
+      }
+      @media (min-width: 1440px) {
+        .container {
+          background-color: black;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="dot"></div>
+      <div class="dot dot-two"></div>
+      <div class="dot dot-three"></div>
+    </div>
+  </body>
+</html>

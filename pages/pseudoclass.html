@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pseudo</title>
+    <style>
+      a {
+        color: blue;
+      }
+
+      a:visited {
+        color: red;
+      }
+      a:hover {
+        color: green;
+      }
+      a:active {
+        color: yellow;
+      }
+      a:focus {
+        color: blueviolet;
+      }
+      button {
+        padding: 10px 15px;
+        border-radius: 5px;
+        background-color: transparent;
+        border: 1px solid black;
+      }
+
+      button:hover {
+        background-color: black;
+      }
+      input:disabled {
+        background-color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="https://google.com">Google</a>
+    <button>Button</button>
+    <input type="text" disabled />
+  </body>
+</html>

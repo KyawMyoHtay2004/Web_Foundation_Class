@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="heading" class="header">
+      <!-- tag node -> p 
+        class node -> .class
+        text node ->.text -->
+      <p class="classa classb">Lorem ipsum dolor sit amet.</p>
+    </div>
+    <div id="heading" class="header">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    <h2 class="header">Lorem ipsum dolor sit amet.</h2>
+    <div>Lorem ipsum dolor sit amet.</div>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p id="output"></p>
+    <script>
+      // DOM
+      // Document Object Model
+      //   getElementById
+      //   getElementsByTagName
+      //   getElementByClassName
+      //   querySelector
+      //   querySelectorAll
+      //   parentNode
+      //   parentElement
+      //   childNodes
+      //   firstChild
+      //   lastChild
+      // firstElementChild
+      // lastElementChild
+      //   nextSibling
+      //   nextElementSibling
+      //   previousSibling
+      //   previousElementSibling
+
+      // eventlistener
+      // create html element in js and append it to the dom and remove and Clone
+      // todo app
+
+      let h1 = document.getElementsByTagName("h1");
+      h1[0].innerHTML = "Hellow World";
+      let p = document.getElementByClassName("header");
+      let idHeading = document.getElementById("heading");
+      //   console.log(idHeading);
+
+      let querySelector = document.querySelector(".heading p");
+      //   querySelector.className = "classc";
+      //   querySelector.classList.add("classc");
+      //   querySelector.classList.remove("classb");
+      querySelector.classList.toggle("classc");
+      console.log(querySelector.parentElement);
+
+      let querySelectorAll = document.querySelectorAll(".header p");
+      let querySelectors = document.querySelectors(".header");
+      console.log(querySelectors.lastElementChild);
+
+      //   let person = {
+      //     walking() {
+      //       console.log("I am walking");
+      //     },
+      //   };
+
+      //   person.walking();
+      // DOM
+      // Document Object Model
+    </script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .header {
+      color: red;
+      text-decoration: underline;
+    }
+    .description {
+      font-size: 18px;
+    }
+  </style>
+  <body>
+    <h1 class="header">Lorem ipsum dolor sit amet.</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, vero.
+    </p>
+    <div id="heading" class="header">
+      <!-- tag node -> p 
+        class node -> .class
+        text node ->.text -->
+      <p class="classa classb">Lorem ipsum dolor sit amet.</p>
+    </div>
+    <div id="heading" class="header">
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    <h2 class="header">Lorem ipsum dolor sit amet.</h2>
+    <div>Lorem ipsum dolor sit amet.</div>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <p id="output"></p>
+
+    <ul id="list">
+      <li>Tea</li>
+      <li>Coffee</li>
+    </ul>
+    <h1 id="heading">Lorem ipsum dolor sit amet.</h1>
+    <button id="delete-btn">Delete Heading</button>
+    <script>
+      let heading = document.getElementById("heading");
+      let deleteBtn = document.getElementById("delete-btn");
+      const cloneHeading = heading.cloneNode(true);
+      console.log(cloneHeading);
+      deleteBtn.addEventListener("click", function () {
+        heading.remove();
+        // console.log("clicked");x
+        // heading.style.color = "red";
+      });
+      // eventlistener
+      // eventlistener
+      // create html element in js and append it to the dom and remove and Clone
+      // todo app
+
+      //   let heading = document.getElementById("heading");
+      //   heading.addEventListener("click", function () {
+      //     // console.log("clicked");
+      //     heading.style.color = "red";
+      //   });
+
+      //   createElement
+
+      //   const divElement = document.createElement("div");
+      //   const h1Element = document.createElement("h1");
+      //   const bodyElement = document.querySelector("body");
+      const liElement = document.getElementById("list");
+      const liElement2 = document.createElement("li");
+      liElement2.innerText = "MILK";
+      console.log(liElement.children);
+      liElement.insertBefore(liElement2, liElement.children[0]);
+      //   h1Element.innerText = "Lorem gjwof wfnownf gwf.";
+      //   const pElement = document.createElement("p");
+      //   pElement.classList.add("description");
+      //   pElement.innerText =
+      //     "lorem twjlf nfonsnfwfjw fjwl jwifjwijf jtgowjfj ojf ";
+      //   divElement.appendChild(h1Element);
+      //   divElement.appendChild(pElement);
+      //   bodyElement.appendChild(divElement);
+
+      //   console.log(divElement);
+      //   console.log(divElement, h1Element, pElement);
+    </script>
+  </body>
+</html>
